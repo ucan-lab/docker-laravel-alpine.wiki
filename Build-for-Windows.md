@@ -25,6 +25,19 @@ It is assumed that Laravel is already installed.
 ```
 $ git clone git@github.com:ucan-lab/docker-laravel.git
 $ cd docker-laravel
+```
+
+### If you change the project directory
+
+`.env`
+
+```
+PROJECT_PATH=./src
+```
+
+### Laravel Install
+
+```
 $ docker-compose up -d --build
 $ docker-compose exec app composer install
 $ docker-compose exec app cp .env.example .env
