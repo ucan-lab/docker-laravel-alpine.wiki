@@ -104,6 +104,7 @@ $ docker-compose run node yarn run dev
 
 ```
 $ docker-compose exec app php artisan tinker
+use Illuminate\Support\Facades\Redis;
 Redis::set('name', 'hoge');
 Redis::get('name');
 ```
