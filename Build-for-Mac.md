@@ -92,6 +92,7 @@ $ make yarn
 
 ```
 $ make tinker
+use Illuminate\Support\Facades\Redis;
 Redis::set('name', 'hoge');
 Redis::get('name');
 ```
