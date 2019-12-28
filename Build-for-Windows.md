@@ -83,7 +83,7 @@ $ docker-compose exec app composer dump-autoload
 ### MySQL connection
 
 ```
-$ docker-compose exec db bash -c 'mysql -uroot -p${MYSQL_PASSWORD} ${MYSQL_DATABASE}'
+$ make mysql
 ```
 
 ### Node(npm)
