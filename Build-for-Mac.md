@@ -21,7 +21,7 @@ $ cd docker-laravel
 
 ### If you change the project directory
 
-`.env`
+docker `.env` file
 
 ```
 PROJECT_PATH=./src
