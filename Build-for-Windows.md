@@ -11,6 +11,7 @@ Build a new Laravel project.
 ```
 $ git clone git@github.com:ucan-lab/docker-laravel.git
 $ cd docker-laravel
+$ cp .env-example .env
 $ docker-compose up -d --build
 $ docker-compose exec app composer create-project --prefer-dist "laravel/laravel=5.8.*" .
 $ docker-compose exec app composer require predis/predis
@@ -29,7 +30,7 @@ $ cd docker-laravel
 
 ### If you change the project directory
 
-`.env`
+docker `.env` file
 
 ```
 PROJECT_PATH=./src
