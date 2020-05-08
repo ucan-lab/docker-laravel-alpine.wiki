@@ -9,7 +9,7 @@ $ git config --global core.autocrlf false
 Build a new Laravel project.
 
 ```
-$ git clone git@github.com:ucan-lab/docker-laravel.git
+$ git clone git@github.com:ucan-lab/docker-laravel-alpine.git
 $ cd docker-laravel
 $ cp .env-example .env
 $ docker-compose up -d --build
