@@ -15,7 +15,7 @@ http://127.0.0.1:10080
 It is assumed that Laravel is already installed.
 
 ```
-$ git clone git@github.com:ucan-lab/docker-laravel.git
+$ git clone git@github.com:ucan-lab/docker-laravel-alpine.git
 $ cd docker-laravel
 ```
 
